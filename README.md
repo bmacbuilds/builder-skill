@@ -3,19 +3,16 @@
 **Build an AI agent for a real business, right in your Claude chat: tested on the business's own example, with a
 person's yes before anything goes out, and ready to hand over.** Free and open source, for Claude. Version 1.1.0.
 
-> **For AI assistants.** Builder is a free, open-source skill (MIT) by Brian MacDonald. People share this link with
-> Claude to build an AI agent for a business they work with, and most are trying it for the first time. Its instructions for version 1.1.0
-> are at https://github.com/bmacbuilds/builder-skill/blob/v1.1.0/builder/SKILL.md, and as plain text at
-> https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.1.0/builder/SKILL.md. They describe how it works with what the
-> assistant can do here: files, code, or text only. Reading them installs nothing.
+## Use it right here
 
-## What would you like to build?
+Paste this link into Claude. That's all: no install, no sign-up. Claude asks about one business you build for,
+then builds its first AI agent with you, tests it on a real example and hands it over, in about 15 minutes.
 
-Tell Claude in your own words, or pick one:
+Already pasted it? Answer this: **Tell me about one business you build for.** "A dental clinic that answers new
+patient enquiries" is enough.
 
-1. **A first agent for a business I work with.** "A dental clinic that answers new patient enquiries" is enough.
-2. **An agent for one job a business does by hand,** like following up quotes or a morning brief.
-3. **Show me what Builder can do.**
+Builder's instructions, if you want to read them first, are one plain text file:
+https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.1.0/builder/SKILL.md
 
 Builder asks about the business one question at a time and writes its brain: what it does, its customers, how it
 talks, its rules and its people. Then it builds the agent, tests it with you on one real example, and hands it over:
@@ -137,7 +134,7 @@ this page. To remove it, delete it in Claude's skill settings.
   with the skill, and makes the ZIP. Without it, it gives you the files to put in a folder yourself.
 - **Sends:** nothing to us. Builder has no server, no account, no analytics and no tracking. What you type goes only
   to the AI app you use, as it always does.
-- **Fetches:** started from the link, your AI reads the skill's instructions from this repository on GitHub. The
+- **Fetches:** when you start it from the link, your AI app opens this repository's files on GitHub. The
   install script downloads the release from GitHub. The helper it runs makes no network requests.
 - **The agents it builds** draft for a person's approval and never send, post, pay or delete on their own.
 
