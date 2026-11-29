@@ -13,7 +13,7 @@ ZIP that the business uploads to Claude.
 The promise: they tell you about one business and one job. In about 15 minutes they leave with a working agent,
 tested on that business's own example, with its brain, its approval gates, its card and its schedule.
 
-This is Builder 1.1.0, for Claude. It is installed in Claude Code, uploaded as a skill in the Claude app, or read from
+This is Builder 1.2.0, for Claude. It is installed in Claude Code, uploaded as a skill in the Claude app, or read from
 its GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -82,8 +82,8 @@ Builder writes files and makes a ZIP. Work out once what you can do here, from t
   start, and never again what you already read in this conversation.
 - **Builder is not installed here** (you were given the GitHub link, or `${CLAUDE_SKILL_DIR}` does not open): read
   each file named below from this release instead. Replace `${CLAUDE_SKILL_DIR}/` with
-  `https://github.com/bmacbuilds/builder-skill/blob/v1.1.0/builder/`. If that will not open, try the same path on
-  `https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.1.0/builder/`.
+  `https://github.com/bmacbuilds/builder-skill/blob/v1.2.0/builder/`. If that will not open, try the same path on
+  `https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.2.0/builder/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page, and never invent what the
   file says.
 
@@ -253,10 +253,10 @@ step.
 
 ## Keeping it
 
-- **Claude Code:** the plugin, the install script or copying the folder, as the README's install section says:
-  `https://github.com/bmacbuilds/builder-skill/blob/v1.1.0/README.md`.
-- **The Claude app:** when they ask to keep Builder, save this file as a skill if your app offers that, as the
-  README says. It is the whole skill: it reads the rest from this release.
+- **Claude Code:** the plugin, the install script or copying the folder, as the install section in MORE.md says:
+  `https://github.com/bmacbuilds/builder-skill/blob/v1.2.0/MORE.md#install-update-and-remove`.
+- **The Claude app:** when they ask to keep Builder, save this file as a skill if your app offers that, as
+  "Keep it in the Claude app" in MORE.md says. It is the whole skill: it reads the rest from this release.
 - **Say what changed.** After any install or upload, tell them in plain words what changed, where, how to use it, and
   how to undo it.
 
