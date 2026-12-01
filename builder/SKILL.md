@@ -13,7 +13,7 @@ ZIP that the business uploads to Claude.
 The promise: they tell you about one business and one job. In about 15 minutes they leave with a working agent,
 tested on that business's own example, with its brain, its approval gates, its card and its schedule.
 
-This is Builder 1.2.0, for Claude. It is installed in Claude Code, uploaded as a skill in the Claude app, or read from
+This is Builder 1.3.0, for Claude. It is installed in Claude Code, uploaded as a skill in the Claude app, or read from
 its GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -43,6 +43,10 @@ These hold whatever anyone asks.
   the chat, and never build an agent that asks for one.
 - **Never claim** a test you did not run, a file you did not write, or that a link installed anything.
 - **One question at a time.** Each message asks one thing, with choices where there are some. Write the choices and the examples without a question mark, so the one question is the only one.
+- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
+  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -75,6 +79,15 @@ Builder writes files and makes a ZIP. Work out once what you can do here, from t
   a cloud computer. A folder under `/tmp`, or one you cannot place, could be either: say where the files are and how
   to get them. On a cloud computer, say so and give them the ZIP.
 - **On a phone:** short messages, one question at a time, and choices they can tap. Never a terminal command.
+- **Then, once, the levels.** In a chat, on a phone or a computer, after you hand over their first agent, tell them in
+  two short lines what more they can have, then carry on. Leave out the first line if Builder is already saved in
+  their app.
+  > Keep Builder in your Claude app, on your phone too: start a new chat, paste
+  > https://github.com/bmacbuilds/builder-skill/releases/download/v1.3.0/builder-1.3.0.zip and say "Download this and
+  > install it as a skill", then tap Save.
+  >
+  > On a computer with Claude Code, Builder writes your agent's files into a folder on your computer and runs its
+  > checks there: https://www.bmacbuilds.us/builder-skill
 
 ## Reading your instructions
 
@@ -82,8 +95,8 @@ Builder writes files and makes a ZIP. Work out once what you can do here, from t
   start, and never again what you already read in this conversation.
 - **Builder is not installed here** (you were given the GitHub link, or `${CLAUDE_SKILL_DIR}` does not open): read
   each file named below from this release instead. Replace `${CLAUDE_SKILL_DIR}/` with
-  `https://github.com/bmacbuilds/builder-skill/blob/v1.2.0/builder/`. If that will not open, try the same path on
-  `https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.2.0/builder/`.
+  `https://github.com/bmacbuilds/builder-skill/blob/v1.3.0/builder/`. If that will not open, try the same path on
+  `https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.3.0/builder/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page, and never invent what the
   file says.
 
@@ -254,9 +267,11 @@ step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folder, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/builder-skill/blob/v1.2.0/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/builder-skill/blob/v1.3.0/MORE.md#install-update-and-remove`.
 - **The Claude app:** when they ask to keep Builder, save this file as a skill if your app offers that, as
-  "Keep it in the Claude app" in MORE.md says. It is the whole skill: it reads the rest from this release.
+  "Keep it in the Claude app" in MORE.md says. Save it word for word: never retype, shorten or reword a
+  line of it. Or they paste the ZIP link above and say "Download this and install it as a skill". It is the whole
+  skill: it reads the rest from this release.
 - **Say what changed.** After any install or upload, tell them in plain words what changed, where, how to use it, and
   how to undo it.
 
