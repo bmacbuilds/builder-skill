@@ -6,4 +6,6 @@ Builds AI agents for a real business, as Claude skills: a business brain, approv
 
 Its skills are in `skills/`. How else to use it, on a phone or a computer: https://github.com/bmacbuilds/builder-skill
 
+Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
+
 Free and open source under the MIT license, by Brian MacDonald.
