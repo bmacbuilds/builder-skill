@@ -8,7 +8,7 @@ Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
 
 **Tell me about one business you build for.** "A dental clinic that answers new patient enquiries" is enough.
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.0/builder/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.1/builder/SKILL.md
 
 It needs code execution on in Claude's settings.
 
