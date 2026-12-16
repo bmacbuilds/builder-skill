@@ -1,7 +1,7 @@
 # Builder
 
 **Build an AI agent for a real business, right in your Claude chat: tested on the business's own example, with a
-person's yes before anything goes out, and ready to hand over.** Free and open source, for Claude. Version 1.5.1.
+person's yes before anything goes out, and ready to hand over.** Free and open source, for Claude. Version 1.5.2.
 
 Paste this link into Claude. That's all: no install, no sign-up. Claude asks about one business you build for,
 then builds its first AI agent with you, tests it on a real example and hands it over, in about 15 minutes.
@@ -52,25 +52,25 @@ Then type `/builder`. If another skill already uses that name, type `/builder:bu
 **Mac or Linux.** Paste this into Terminal:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.1/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.2/install.sh | bash
 ```
 
 **Windows.** Paste this into PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.1/install.ps1 -OutFile "$env:TEMP\builder-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\builder-install.ps1"
+irm https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.2/install.ps1 -OutFile "$env:TEMP\builder-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\builder-install.ps1"
 ```
 
-You can read the [Mac and Linux installer](https://github.com/bmacbuilds/builder-skill/blob/v1.5.1/install.sh) or the
-[Windows installer](https://github.com/bmacbuilds/builder-skill/blob/v1.5.1/install.ps1) first. Each adds Builder's own folders to
+You can read the [Mac and Linux installer](https://github.com/bmacbuilds/builder-skill/blob/v1.5.2/install.sh) or the
+[Windows installer](https://github.com/bmacbuilds/builder-skill/blob/v1.5.2/install.ps1) first. Each adds Builder's own folders to
 your Claude Code skills and changes nothing else, and never replaces a skill that is not Builder without asking you.
 
 Then open Claude Code and type `/builder`.
 
-**Update** to this version, 1.5.1 (Mac or Linux):
+**Update** to this version, 1.5.2 (Mac or Linux):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.1/install.sh | bash -s -- --update
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.2/install.sh | bash -s -- --update
 ```
 
 On Windows, add ` -Update` to the end of the Windows install line.
@@ -78,7 +78,7 @@ On Windows, add ` -Update` to the end of the Windows install line.
 **Another skill already uses `/builder`?** Install Builder as `/bmac-builder` instead:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.1/install.sh | bash -s -- --name bmac-builder
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.2/install.sh | bash -s -- --name bmac-builder
 ```
 
 On Windows, add ` -Name bmac-builder` to the end of the Windows install line.
@@ -86,10 +86,10 @@ On Windows, add ` -Name bmac-builder` to the end of the Windows install line.
 **Remove it.** Nothing you made with it is ever touched.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.1/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.2/uninstall.sh | bash
 ```
 
-On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/builder-skill/blob/v1.5.1/uninstall.ps1) the same way as the installer.
+On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/builder-skill/blob/v1.5.2/uninstall.ps1) the same way as the installer.
 
 </details>
 
@@ -110,9 +110,24 @@ To use it in one project only, copy the same folder into that project's `.claude
 <details>
 <summary><b>Keep it in the Claude app</b></summary>
 
-Ask Claude to save Builder as a skill. It saves the main instructions to your Claude account, and they read every
-other file from their own release. A saved copy does not update itself: to update it, ask Claude to save it again from
-this page. To remove it, delete it in Claude's skill settings.
+Claude can't save a skill to your account by itself, so you add it once:
+
+1. Download [builder.zip](https://github.com/bmacbuilds/builder-skill/releases/download/v1.5.2/builder.zip).
+2. In Claude, open **Customize → Skills → Upload** and choose that file.
+
+On a phone, you can instead start a new chat, paste that link, say "Download this and install it as a skill",
+then tap Save. It does not update itself: to update it, do the same with the newest builder.zip. To remove it,
+delete it in Claude's skill settings.
+
+</details>
+
+<details>
+<summary><b>Keep it in ChatGPT</b></summary>
+
+On a ChatGPT Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same builder.zip: open **Plugins**, the
+**Skills** tab, then **Add → Upload from your computer**, and choose the file. ChatGPT checks it first; most skills
+are ready right away. OpenAI does not offer skill uploads on Free, Plus or Pro yet ([OpenAI's page](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)): there,
+paste this page's link into a new chat whenever you want Builder.
 
 </details>
 
@@ -135,7 +150,7 @@ this page. To remove it, delete it in Claude's skill settings.
 
 ## Free and open source
 
-Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/builder-skill/blob/v1.5.1/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/builder-skill/blob/v1.5.1/NOTICE)
+Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/builder-skill/blob/v1.5.2/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/builder-skill/blob/v1.5.2/NOTICE)
 
 Builder is free. Any usage limits or plan requirements are those of Claude. This project is not affiliated with
 Anthropic; Claude is a trademark of its owner.
