@@ -6,9 +6,9 @@ Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 
 ## Use it right here
 
-**Tell me about one business you build for.** "A dental clinic that answers new patient enquiries" is enough.
+**Tell me about one business, yours or a client's, and the one job you want an AI agent to take off its plate.** "A dental clinic that answers new patient enquiries" is enough.
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.3/builder/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.4/builder/SKILL.md
 
 It needs code execution on in Claude's settings.
 

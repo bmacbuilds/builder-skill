@@ -1,17 +1,17 @@
 # Builder
 
-**Build an AI agent for a real business, right in your Claude chat: tested on the business's own example, with a person's yes before anything goes out, and ready to hand over.** Free and open source, for Claude. Version 1.5.3.
+**Build an AI agent for a real business, right in your Claude chat: tested on the business's own example, with a person's yes before anything goes out, and ready to hand over.** Free and open source, for Claude. Version 1.5.4.
 
 ## Use it right here
 
-Paste this link into Claude. That's all: no install, no sign-up. Claude asks about one business you build for,
+Paste this link into Claude. That's all: no install, no sign-up. Claude asks about one business, yours or a client's,
 then builds its first AI agent with you, tests it on a real example and hands it over, in about 15 minutes.
 
-Already pasted it? Answer this: **Tell me about one business you build for.** "A dental clinic that answers new
-patient enquiries" is enough.
+Already pasted it? Answer this: **Tell me about one business, yours or a client's, and the one job you want an AI
+agent to take off its plate.** "A dental clinic that answers new patient enquiries" is enough.
 
 Builder's instructions, if you want to read them first, are one plain text file:
-https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.3/builder/SKILL.md
+https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.4/builder/SKILL.md
 
 No sign-up and nothing sent to us. Builder needs Claude with code execution on.
 

@@ -1,16 +1,19 @@
 # Builder
 
 **Build an AI agent for a real business, right in your Claude chat: tested on the business's own example, with a
-person's yes before anything goes out, and ready to hand over.** Free and open source, for Claude. Version 1.5.3.
+person's yes before anything goes out, and ready to hand over.** Free and open source, for Claude. Version 1.5.4.
 
-Paste this link into Claude. That's all: no install, no sign-up. Claude asks about one business you build for,
+Paste this link into Claude. That's all: no install, no sign-up. Claude asks about one business, yours or a client's,
 then builds its first AI agent with you, tests it on a real example and hands it over, in about 15 minutes.
 
-Builder asks about the business one question at a time and writes its brain: what it does, its customers, how it
-talks, its rules and its people. Then it builds the agent, tests it with you on one real example, and hands it over:
+Builder asks for the business, the job and one real example, and shows you a first draft on that example. Then it
+asks once for what the draft was missing and writes the business's brain: what it does, its customers, how it
+talks, its rules and its people. Then it builds the agent, tests it with you on the same example, and hands it over:
 
-- **The agent,** as a ZIP the business uploads to Claude. It reads the business's brain first, drafts its work, and
-  asks a person before anything is sent, posted, paid or deleted.
+- **The agent,** as a ZIP the business uploads to Claude. In Claude Code it can add the agent to your folder's
+  skills instead, and in a chat with no files (ChatGPT, or a phone) it gives you the agent as text to paste into a
+  Project. The agent reads the business's brain first, drafts its work, and asks a person before anything is sent,
+  posted, paid or deleted.
 - **Its card:** its name, its job, what it reads, what it asks approval for, and when it should run.
 - **Three install lines** for whoever will use it.
 
@@ -52,25 +55,25 @@ Then type `/builder`. If another skill already uses that name, type `/builder:bu
 **Mac or Linux.** Paste this into Terminal:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.3/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.4/install.sh | bash
 ```
 
 **Windows.** Paste this into PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.3/install.ps1 -OutFile "$env:TEMP\builder-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\builder-install.ps1"
+irm https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.4/install.ps1 -OutFile "$env:TEMP\builder-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\builder-install.ps1"
 ```
 
-You can read the [Mac and Linux installer](https://github.com/bmacbuilds/builder-skill/blob/v1.5.3/install.sh) or the
-[Windows installer](https://github.com/bmacbuilds/builder-skill/blob/v1.5.3/install.ps1) first. Each adds Builder's own folders to
+You can read the [Mac and Linux installer](https://github.com/bmacbuilds/builder-skill/blob/v1.5.4/install.sh) or the
+[Windows installer](https://github.com/bmacbuilds/builder-skill/blob/v1.5.4/install.ps1) first. Each adds Builder's own folders to
 your Claude Code skills and changes nothing else, and never replaces a skill that is not Builder without asking you.
 
 Then open Claude Code and type `/builder`.
 
-**Update** to this version, 1.5.3 (Mac or Linux):
+**Update** to this version, 1.5.4 (Mac or Linux):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.3/install.sh | bash -s -- --update
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.4/install.sh | bash -s -- --update
 ```
 
 On Windows, add ` -Update` to the end of the Windows install line.
@@ -78,7 +81,7 @@ On Windows, add ` -Update` to the end of the Windows install line.
 **Another skill already uses `/builder`?** Install Builder as `/bmac-builder` instead:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.3/install.sh | bash -s -- --name bmac-builder
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.4/install.sh | bash -s -- --name bmac-builder
 ```
 
 On Windows, add ` -Name bmac-builder` to the end of the Windows install line.
@@ -86,10 +89,10 @@ On Windows, add ` -Name bmac-builder` to the end of the Windows install line.
 **Remove it.** Nothing you made with it is ever touched.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.3/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/builder-skill/v1.5.4/uninstall.sh | bash
 ```
 
-On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/builder-skill/blob/v1.5.3/uninstall.ps1) the same way as the installer.
+On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/builder-skill/blob/v1.5.4/uninstall.ps1) the same way as the installer.
 
 </details>
 
@@ -112,7 +115,7 @@ To use it in one project only, copy the same folder into that project's `.claude
 
 Claude can't save a skill to your account by itself, so you add it once:
 
-1. Download [builder.zip](https://github.com/bmacbuilds/builder-skill/releases/download/v1.5.3/builder.zip).
+1. Download [builder.zip](https://github.com/bmacbuilds/builder-skill/releases/download/v1.5.4/builder.zip).
 2. In Claude, open **Customize → Skills → Upload** and choose that file.
 
 On a phone, you can instead start a new chat, paste that link, say "Download this and install it as a skill",
@@ -150,7 +153,7 @@ paste this page's link into a new chat whenever you want Builder.
 
 ## Free and open source
 
-Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/builder-skill/blob/v1.5.3/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/builder-skill/blob/v1.5.3/NOTICE)
+Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/builder-skill/blob/v1.5.4/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/builder-skill/blob/v1.5.4/NOTICE)
 
 Builder is free. Any usage limits or plan requirements are those of Claude. This project is not affiliated with
 Anthropic; Claude is a trademark of its owner.
