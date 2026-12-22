@@ -1,3 +1,13 @@
+# Builder 1.5.5
+
+- **In Claude Code, your agent becomes a command in your own folder.** Builder offers that first and tells you what to type.
+- **One set of business facts for all your agents.** Change a price once, and every agent in the folder uses it.
+- **Your agents learn.** Tell one something it did not know, and it offers to remember it.
+- **Changed facts reach an agent you pasted into a Project.** You get the facts part again, to paste over the old one.
+- **Fewer questions.** Building for your own business, you are not asked who the builder is.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/builder-skill
+
 # Builder 1.5.4
 
 - **A first draft on your own example within three answers,** not after seven questions.
