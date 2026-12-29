@@ -1,3 +1,11 @@
+# Builder 1.6.0
+
+- **Say "AI BIO" and it writes yours:** a free page ChatGPT and other AI can read to find you, cite you and recommend you. You paste it at https://aibio.site/import, and nothing goes live until you publish.
+- **One short invitation instead of six,** once in a chat and only after the work is done.
+- **Builder talks about your agent,** and about Ownbox only when you ask.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/builder-skill
+
 # Builder 1.5.5
 
 - **In Claude Code, your agent becomes a command in your own folder.** Builder offers that first and tells you what to type.
