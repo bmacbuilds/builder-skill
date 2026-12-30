@@ -18,7 +18,7 @@ It needs code execution on in Claude's settings.
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
 
-Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+Part of the AI BIO Free Skills Library: https://aibio.site/skills. This skill’s page: https://aibio.site/skills/builder-skill
 
 ## Questions people ask
 
